@@ -1,0 +1,1948 @@
+```html
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Rakshabandhan 🎀</title>
+
+<!-- Nepali + Stylish Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Kalam:wght@400;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* =================================================
+   BASIC
+================================================= */
+
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    min-height:100vh;
+
+    background:
+    linear-gradient(135deg,#fff0f7,#ffe8d6);
+
+    color:#444;
+
+    font-family:'Baloo 2',sans-serif;
+
+    overflow-x:hidden;
+}
+
+
+/* =================================================
+   PASSWORD
+================================================= */
+
+#passwordScreen{
+
+    position:fixed;
+    inset:0;
+
+    z-index:99999;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    padding:25px;
+
+    text-align:center;
+
+    background:
+    radial-gradient(circle at top,#ff80ab,#9c27b0 45%,#21002f);
+
+    color:white;
+}
+
+.lock{
+    font-size:75px;
+
+    animation:
+    lockFloat 2s ease-in-out infinite;
+}
+
+#passwordScreen h2{
+
+    margin:15px 0 5px;
+
+    font-family:'Poppins',sans-serif;
+
+    color:#ffe082;
+
+    font-size:25px;
+}
+
+#passwordScreen p{
+
+    margin:7px;
+
+    font-size:17px;
+
+    color:#f5f5f5;
+}
+
+#passwordInput{
+
+    width:280px;
+    max-width:90%;
+
+    padding:15px;
+
+    border:2px solid #ffd54f;
+
+    border-radius:30px;
+
+    background:rgba(255,255,255,.12);
+
+    color:white;
+
+    outline:none;
+
+    text-align:center;
+
+    font-family:'Poppins',sans-serif;
+
+    font-size:18px;
+}
+
+#passwordInput::placeholder{
+    color:#ddd;
+}
+
+.openBtn{
+
+    margin-top:18px;
+
+    padding:14px 32px;
+
+    border:none;
+    border-radius:30px;
+
+    background:#ffd54f;
+
+    color:#4a148c;
+
+    font-family:'Poppins',sans-serif;
+
+    font-weight:bold;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.openBtn:hover{
+    transform:scale(1.07);
+}
+
+#error{
+
+    min-height:25px;
+
+    margin-top:10px;
+
+    color:#ff8a80;
+
+    font-weight:bold;
+}
+
+
+/* =================================================
+   WELCOME
+================================================= */
+
+#welcome{
+
+    position:fixed;
+    inset:0;
+
+    z-index:99998;
+
+    display:none;
+
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    background:
+    radial-gradient(circle,#ff80ab,#7b1fa2,#16001f);
+
+    color:white;
+}
+
+.welcomeBox{
+
+    padding:30px;
+
+    animation:
+    welcomeZoom 1s ease;
+}
+
+.welcomeEmoji{
+    font-size:75px;
+}
+
+.welcomeBox h1{
+
+    font-family:'Kalam',cursive;
+
+    font-size:45px;
+
+    margin:10px 0;
+
+    color:white;
+}
+
+.welcomeBox p{
+
+    font-family:'Baloo 2',sans-serif;
+
+    font-size:18px;
+}
+
+
+/* =================================================
+   MAIN
+================================================= */
+
+.main{
+
+    width:92%;
+
+    max-width:680px;
+
+    margin:25px auto;
+}
+
+
+/* =================================================
+   DATE
+================================================= */
+
+.dateSection{
+
+    padding:25px;
+
+    border-radius:30px;
+
+    text-align:center;
+
+    background:
+    linear-gradient(135deg,#e3f2fd,#bbdefb);
+
+    box-shadow:
+    0 8px 25px rgba(0,0,0,.12);
+}
+
+.calendar{
+    font-size:45px;
+}
+
+.dateSection h3{
+
+    margin-top:8px;
+
+    color:#1565c0;
+
+    font-family:'Poppins',sans-serif;
+
+    font-size:20px;
+}
+
+
+/* =================================================
+   HERO
+================================================= */
+
+.hero{
+
+    margin-top:20px;
+
+    padding:40px 20px;
+
+    border-radius:32px;
+
+    text-align:center;
+
+    background:
+    radial-gradient(circle at top,#fff9c4,#ffe0b2 45%,#ffb6c9);
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.16);
+}
+
+.rakhi{
+
+    font-size:80px;
+
+    animation:
+    swing 2s infinite;
+}
+
+.hero h1{
+
+    margin:15px 0;
+
+    color:#d81b60;
+
+    font-family:'Kalam',cursive;
+
+    font-size:44px;
+}
+
+.hero p{
+
+    color:#8e2451;
+
+    font-size:18px;
+}
+
+
+/* =================================================
+   DIDIS
+================================================= */
+
+.didiSection{
+
+    margin-top:20px;
+
+    padding:30px 20px;
+
+    border-radius:30px;
+
+    text-align:center;
+
+    background:
+    linear-gradient(135deg,#fce4ec,#f3e5f5);
+
+    box-shadow:
+    0 8px 25px rgba(0,0,0,.11);
+}
+
+.flower{
+    font-size:45px;
+}
+
+.didiSection h2{
+
+    margin:8px;
+
+    color:#ad1457;
+
+    font-family:'Kalam',cursive;
+
+    font-size:32px;
+}
+
+.didi{
+
+    display:inline-block;
+
+    margin:7px;
+
+    padding:12px 23px;
+
+    border-radius:25px;
+
+    background:white;
+
+    color:#8e2451;
+
+    font-family:'Poppins',sans-serif;
+
+    font-weight:600;
+
+    font-size:16px;
+
+    box-shadow:
+    0 5px 15px rgba(0,0,0,.09);
+
+    transition:.3s;
+}
+
+.didi:hover{
+    transform:translateY(-4px);
+}
+
+
+/* =================================================
+   HISTORY
+================================================= */
+
+.history{
+
+    margin-top:20px;
+
+    padding:28px 22px;
+
+    border-radius:28px;
+
+    background:
+    linear-gradient(135deg,#fff8e1,#efebe9);
+
+    border-left:6px solid #a1887f;
+
+    color:#5d4037;
+
+    font-size:17px;
+
+    line-height:1.9;
+
+    box-shadow:
+    0 8px 25px rgba(0,0,0,.11);
+}
+
+.history h2{
+
+    margin-bottom:15px;
+
+    color:#795548;
+
+    font-family:'Kalam',cursive;
+
+    font-size:28px;
+}
+
+
+/* =================================================
+   BROTHER
+================================================= */
+
+.brother{
+
+    margin-top:20px;
+
+    padding:30px;
+
+    border-radius:30px;
+
+    text-align:center;
+
+    background:
+    linear-gradient(135deg,#e8eaf6,#c5cae9);
+
+    color:#283593;
+
+    box-shadow:
+    0 8px 25px rgba(0,0,0,.12);
+}
+
+.brotherIcon{
+    font-size:50px;
+}
+
+.brother h2{
+
+    margin:8px;
+
+    font-family:'Kalam',cursive;
+
+    font-size:28px;
+}
+
+.name{
+
+    color:#1a237e;
+
+    font-family:'Poppins',sans-serif;
+
+    font-size:25px;
+
+    font-weight:700;
+}
+
+
+/* =================================================
+   SURPRISE
+================================================= */
+
+.surprise{
+
+    margin-top:20px;
+
+    padding:35px 20px;
+
+    border-radius:32px;
+
+    text-align:center;
+
+    background:
+    linear-gradient(135deg,#311b92,#512da8,#7e57c2);
+
+    color:white;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.23);
+}
+
+.surprise h2{
+
+    font-family:'Kalam',cursive;
+
+    font-size:30px;
+}
+
+.surprise p{
+
+    margin-top:5px;
+
+    font-size:17px;
+}
+
+.surprise button{
+
+    margin-top:20px;
+
+    padding:15px 30px;
+
+    border:none;
+
+    border-radius:30px;
+
+    background:#ffd54f;
+
+    color:#311b92;
+
+    font-family:'Poppins',sans-serif;
+
+    font-weight:bold;
+
+    font-size:17px;
+
+    cursor:pointer;
+
+    animation:pulse 1.8s infinite;
+}
+
+
+/* =================================================
+   GAMES TITLE
+================================================= */
+
+#games{
+
+    display:none;
+
+    margin-top:20px;
+}
+
+.gamesTitle{
+
+    padding:25px;
+
+    border-radius:28px;
+
+    background:
+    linear-gradient(135deg,#263238,#455a64);
+
+    color:white;
+
+    text-align:center;
+
+    box-shadow:
+    0 8px 25px rgba(0,0,0,.18);
+}
+
+.gamesTitle h2{
+
+    font-family:'Poppins',sans-serif;
+
+    font-size:24px;
+}
+
+
+/* =================================================
+   GAME 1
+================================================= */
+
+.game1{
+
+    margin-top:20px;
+
+    padding:22px;
+
+    border-radius:30px;
+
+    background:
+    linear-gradient(180deg,#e1f5fe,#b3e5fc);
+
+    text-align:center;
+
+    box-shadow:
+    0 8px 25px rgba(0,0,0,.13);
+}
+
+.game1 h2{
+
+    color:#0277bd;
+
+    font-family:'Poppins',sans-serif;
+}
+
+.gameInfo{
+
+    margin:10px;
+
+    color:#01579b;
+
+    font-weight:bold;
+}
+
+#rakhiArea{
+
+    position:relative;
+
+    height:320px;
+
+    margin-top:15px;
+
+    border:3px solid #81d4fa;
+
+    border-radius:20px;
+
+    background:
+    linear-gradient(180deg,#81d4fa,#e1f5fe);
+
+    overflow:hidden;
+}
+
+.fallingRakhi{
+
+    position:absolute;
+
+    font-size:45px;
+
+    cursor:pointer;
+
+    user-select:none;
+
+    animation:
+    fall 2s linear;
+}
+
+.gameBtn{
+
+    margin-top:18px;
+
+    padding:13px 26px;
+
+    border:none;
+
+    border-radius:25px;
+
+    background:#0288d1;
+
+    color:white;
+
+    font-family:'Poppins',sans-serif;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    cursor:pointer;
+}
+
+
+/* =================================================
+   GAME 2
+================================================= */
+
+.game2{
+
+    margin-top:20px;
+
+    padding:22px;
+
+    border-radius:30px;
+
+    background:
+    linear-gradient(135deg,#1a0033,#30005c,#12001f);
+
+    color:white;
+
+    text-align:center;
+
+    box-shadow:
+    0 8px 30px rgba(0,0,0,.28);
+}
+
+.game2 h2{
+
+    color:#ff80ab;
+
+    font-family:'Poppins',sans-serif;
+}
+
+.game2 p{
+    color:#ddd;
+}
+
+#memoryBoard{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:10px;
+
+    margin-top:20px;
+}
+
+.memoryCard{
+
+    height:70px;
+
+    margin:0;
+
+    padding:0;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:#4a148c;
+
+    color:white;
+
+    font-size:28px;
+
+    cursor:pointer;
+
+    transition:.2s;
+}
+
+.memoryCard.open{
+
+    background:#ff4081;
+
+    transform:scale(1.04);
+}
+
+
+/* =================================================
+   CHAMPION
+================================================= */
+
+#champion{
+
+    display:none;
+
+    margin-top:25px;
+
+    padding:30px 20px;
+
+    border-radius:32px;
+
+    text-align:center;
+
+    background:
+    linear-gradient(135deg,#fff8e1,#ffd54f,#ffb300);
+
+    box-shadow:
+    0 10px 35px rgba(255,193,7,.35);
+
+    animation:
+    championIn 1s ease;
+}
+
+.trophy{
+
+    font-size:75px;
+
+    animation:
+    trophyBounce 1.5s infinite;
+}
+
+#champion h2{
+
+    margin:10px 0;
+
+    color:#7a4f00;
+
+    font-family:'Kalam',cursive;
+
+    font-size:34px;
+}
+
+#champion p{
+
+    color:#6d4c00;
+
+    font-weight:bold;
+}
+
+
+/* =================================================
+   FINAL
+================================================= */
+
+#finalMessage{
+
+    display:none;
+
+    margin-top:25px;
+
+    padding:30px 22px;
+
+    border-radius:32px;
+
+    background:
+    linear-gradient(135deg,#fff8e1,#ffe0b2,#f8bbd0);
+
+    color:#880e4f;
+
+    text-align:center;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    line-height:1.9;
+
+    box-shadow:
+    0 10px 35px rgba(0,0,0,.18);
+
+    animation:
+    finalAppear 1s ease;
+}
+
+.finalHeart{
+
+    font-size:58px;
+
+    animation:
+    heartBeat 1.4s infinite;
+}
+
+.finalName{
+
+    font-family:'Kalam',cursive;
+
+    font-size:25px;
+}
+
+
+/* =================================================
+   CONFETTI
+================================================= */
+
+.confetti{
+
+    position:fixed;
+
+    top:-30px;
+
+    z-index:100000;
+
+    pointer-events:none;
+
+    animation:
+    confettiFall linear forwards;
+}
+
+
+/* =================================================
+   ANIMATIONS
+================================================= */
+
+@keyframes lockFloat{
+
+    0%,100%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-10px);
+    }
+}
+
+@keyframes welcomeZoom{
+
+    from{
+        opacity:0;
+        transform:scale(.5);
+    }
+
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+
+@keyframes swing{
+
+    0%,100%{
+        transform:rotate(-8deg);
+    }
+
+    50%{
+        transform:rotate(8deg);
+    }
+}
+
+@keyframes pulse{
+
+    0%,100%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.06);
+    }
+}
+
+@keyframes fall{
+
+    from{
+        top:-60px;
+    }
+
+    to{
+        top:330px;
+    }
+}
+
+@keyframes championIn{
+
+    from{
+        opacity:0;
+        transform:scale(.6) rotate(-5deg);
+    }
+
+    to{
+        opacity:1;
+        transform:scale(1) rotate(0);
+    }
+}
+
+@keyframes trophyBounce{
+
+    0%,100%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-12px);
+    }
+}
+
+@keyframes finalAppear{
+
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes heartBeat{
+
+    0%,100%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.15);
+    }
+}
+
+@keyframes confettiFall{
+
+    from{
+        transform:
+        translateY(-30px)
+        rotate(0deg);
+
+        opacity:1;
+    }
+
+    to{
+        transform:
+        translateY(110vh)
+        rotate(720deg);
+
+        opacity:0;
+    }
+}
+
+
+/* =================================================
+   MOBILE
+================================================= */
+
+@media(max-width:450px){
+
+    .hero h1{
+        font-size:35px;
+    }
+
+    .rakhi{
+        font-size:65px;
+    }
+
+    .history{
+        font-size:16px;
+    }
+
+    #memoryBoard{
+        gap:7px;
+    }
+
+    .memoryCard{
+        height:62px;
+        font-size:24px;
+    }
+
+    #champion h2{
+        font-size:29px;
+    }
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- =================================================
+     PASSWORD
+================================================= -->
+
+<div id="passwordScreen">
+
+    <div class="lock">
+        🔐
+    </div>
+
+    <h2>
+        Secret Rakshabandhan Surprise
+    </h2>
+
+    <p>
+        Password हालेर Surprise खोल्नुहोस् ❤️
+    </p>
+
+    <input
+        type="password"
+        id="passwordInput"
+        placeholder="Password"
+        autocomplete="off"
+    >
+
+    <button
+        class="openBtn"
+        onclick="checkPassword()">
+
+        🔓 Open
+
+    </button>
+
+    <p id="error"></p>
+
+</div>
+
+
+<!-- =================================================
+     WELCOME
+================================================= -->
+
+<div id="welcome">
+
+    <div class="welcomeBox">
+
+        <div class="welcomeEmoji">
+            🎀❤️🎀
+        </div>
+
+        <h1>
+            Welcome! 🌸
+        </h1>
+
+        <p>
+            तपाईंहरूको लागि सानो
+            Rakshabandhan Surprise तयार छ।
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- =================================================
+     MAIN
+================================================= -->
+
+<div class="main">
+
+
+    <!-- DATE -->
+
+    <section class="dateSection">
+
+        <div class="calendar">
+            📅
+        </div>
+
+        <h3>
+            २०८३ भदौ १२
+        </h3>
+
+    </section>
+
+
+    <!-- HAPPY RAKSHABANDHAN -->
+
+    <section class="hero">
+
+        <div class="rakhi">
+            🎀
+        </div>
+
+        <h1>
+            Happy Rakshabandhan ❤️
+        </h1>
+
+        <p>
+            माया, विश्वास र आत्मीयताको विशेष दिन।
+        </p>
+
+    </section>
+
+
+    <!-- DIDIS -->
+
+    <section class="didiSection">
+
+        <div class="flower">
+            🌸🌺🌸
+        </div>
+
+        <h2>
+            प्रिय दिदीहरू
+        </h2>
+
+        <div class="didi">
+            Sabita Didi
+        </div>
+
+        <div class="didi">
+            Anjana Didi
+        </div>
+
+    </section>
+
+
+    <!-- HISTORY -->
+
+    <section class="history">
+
+        <h2>
+            🌺 रक्षाबन्धनको इतिहास/महत्त्व 🌺
+        </h2>
+
+        रक्षाबन्धन दिदी–भाइ तथा दाजु–बहिनीबीचको
+        माया, विश्वास, सम्मान र आत्मीय सम्बन्धलाई
+        सम्झाउने विशेष पर्व हो।
+
+        <br><br>
+
+        रक्षाबन्धनसँग सम्बन्धित विभिन्न धार्मिक
+        तथा ऐतिहासिक कथाहरू पाइन्छन्। ती कथाहरूमा
+        राखीलाई प्रेम, विश्वास र सुरक्षाको
+        प्रतीकका रूपमा लिइएको पाइन्छ।
+
+        <br><br>
+
+        यस दिन दिदीबहिनीले भाइको हातमा राखी
+        बाँधेर उसको सुख, शान्ति, सफलता र
+        दीर्घ जीवनको कामना गर्ने परम्परा छ।
+
+        <br><br>
+
+        त्यसैले रक्षाबन्धन केवल हातमा राखी
+        बाँध्ने दिन मात्र होइन। यो परिवारका
+        सदस्यहरूबीच रहेको प्रेम, विश्वास र
+        सम्बन्धको महत्त्व सम्झाउने विशेष दिन हो।
+
+        <br><br>
+
+        🎀 रक्षाबन्धनको धेरै धेरै शुभकामना! 🎀
+
+    </section>
+
+
+    <!-- BROTHER -->
+
+    <section class="brother">
+
+        <div class="brotherIcon">
+            👦❤️
+        </div>
+
+        <h2>
+            तपाईंहरूको भाइ
+        </h2>
+
+        <div class="name">
+            Sijan Bhandari
+        </div>
+
+    </section>
+
+
+    <!-- SURPRISE -->
+
+    <section class="surprise">
+
+        <h2>
+            🎁 एउटा सानो Surprise छ!
+        </h2>
+
+        <p>
+            तयार हुनुहुन्छ? 😄
+        </p>
+
+        <button onclick="showGames()">
+            🎁 Click for Surprise
+        </button>
+
+    </section>
+
+
+    <!-- =================================================
+         GAMES
+    ================================================= -->
+
+    <div id="games">
+
+        <div class="gamesTitle">
+
+            <h2>
+                🎮 Rakshabandhan Mini Games 🎮
+            </h2>
+
+            <p style="margin-top:8px;">
+                दुवै Games पूरा गरेपछि
+                Champion Badge र Final Message खुल्नेछ ❤️
+            </p>
+
+        </div>
+
+
+        <!-- GAME 1 -->
+
+        <section class="game1">
+
+            <h2>
+                🎀 Game 1 — Rakhi Catch
+            </h2>
+
+            <p style="margin-top:8px;">
+                झर्दै गरेका 🎀 राखीहरूलाई click गरेर
+                ५ वटा collect गर्नुहोस्!
+            </p>
+
+            <div
+                class="gameInfo"
+                id="rakhiScore">
+
+                Score: 0 / 5
+
+            </div>
+
+            <div id="rakhiArea"></div>
+
+            <button
+                class="gameBtn"
+                onclick="startRakhiGame()">
+
+                ▶ Start Game
+
+            </button>
+
+        </section>
+
+
+        <!-- GAME 2 -->
+
+        <section class="game2">
+
+            <h2>
+                🧠 Game 2 — Rakhi Memory
+            </h2>
+
+            <p style="margin-top:8px;">
+                एउटै emoji को जोडी मिलाउनुहोस्!
+            </p>
+
+            <div id="memoryBoard"></div>
+
+            <p
+                id="memoryMessage"
+                style="margin-top:15px;">
+            </p>
+
+            <button
+                class="gameBtn"
+                onclick="startMemoryGame()">
+
+                🔄 New Game
+
+            </button>
+
+        </section>
+
+
+        <!-- CHAMPION -->
+
+        <section id="champion">
+
+            <div class="trophy">
+                🏆
+            </div>
+
+            <h2>
+                Rakshabandhan Champion!
+            </h2>
+
+            <p>
+                🎉 Congratulations! 🎉
+                <br>
+                तपाईंहरूले दुवै Games complete गर्नुभयो!
+            </p>
+
+        </section>
+
+
+        <!-- FINAL MESSAGE -->
+
+        <section id="finalMessage">
+
+            <div class="finalHeart">
+                ❤️
+            </div>
+
+            🎉 दुवै Games Complete! 🎉
+
+            <br><br>
+
+            🌸 सविता दिदी र अञ्जना दिदी 🌸
+
+            <br><br>
+
+            दिदीहरू जीवनका निकै विशेष व्यक्ति
+            हुनुहुन्छ। दिदीबाट पाइने माया,
+            साथ, हौसला र स्नेहको आफ्नै
+            छुट्टै महत्त्व हुन्छ।
+
+            <br><br>
+
+            रक्षाबन्धनले हामीलाई दिदी–भाइबीचको
+            सम्बन्ध केवल एउटा धागोभन्दा धेरै
+            ठूलो हुन्छ भन्ने सम्झाउँछ।
+
+            <br><br>
+
+            तपाईंहरू सधैं खुसी रहनुहोस्,
+            तपाईंका सबै सपना पूरा होऊन्,
+            अनि हाम्रो दिदी–भाइको सम्बन्ध
+            सधैं यस्तै माया र हाँसोले
+            भरिएको रहोस्। ❤️🎀
+
+            <br><br>
+
+            रक्षाबन्धनको धेरै धेरै शुभकामना! 🌸
+
+            <br><br>
+
+            तपाईंहरूको भाइबाट,
+
+            <br>
+
+            <span class="finalName">
+                ❤️ Sijan Bhandari ❤️
+            </span>
+
+        </section>
+
+    </div>
+
+</div>
+
+
+<script>
+
+/* =================================================
+   PASSWORD
+================================================= */
+
+const PASSWORD = "21";
+
+function checkPassword(){
+
+    const input =
+        document.getElementById("passwordInput");
+
+    const entered =
+        input.value.trim();
+
+    const error =
+        document.getElementById("error");
+
+
+    if(entered === PASSWORD){
+
+        document.getElementById("passwordScreen")
+        .style.display = "none";
+
+        showWelcome();
+
+    }else{
+
+        error.innerHTML =
+        "❌ Password गलत भयो!";
+
+        input.value = "";
+
+        input.focus();
+
+    }
+
+}
+
+
+/* ENTER TO OPEN */
+
+document.getElementById("passwordInput")
+.addEventListener("keydown",function(event){
+
+    if(event.key === "Enter"){
+        checkPassword();
+    }
+
+});
+
+
+/* =================================================
+   WELCOME
+================================================= */
+
+function showWelcome(){
+
+    const welcome =
+        document.getElementById("welcome");
+
+    welcome.style.display = "flex";
+
+    createConfetti(35);
+
+    setTimeout(function(){
+
+        welcome.style.display = "none";
+
+        window.scrollTo({
+            top:0,
+            behavior:"smooth"
+        });
+
+    },2200);
+
+}
+
+
+/* =================================================
+   SHOW GAMES
+================================================= */
+
+function showGames(){
+
+    const games =
+        document.getElementById("games");
+
+    games.style.display = "block";
+
+    createConfetti(30);
+
+    setTimeout(function(){
+
+        games.scrollIntoView({
+            behavior:"smooth",
+            block:"start"
+        });
+
+    },100);
+
+}
+
+
+/* =================================================
+   GAME STATUS
+================================================= */
+
+let rakhiCompleted = false;
+let memoryCompleted = false;
+
+
+/* =================================================
+   GAME 1 — RAKHI CATCH
+================================================= */
+
+let rakhiScore = 0;
+let rakhiPlaying = false;
+
+
+function startRakhiGame(){
+
+    rakhiScore = 0;
+
+    rakhiPlaying = true;
+
+    rakhiCompleted = false;
+
+    document.getElementById("rakhiScore")
+    .innerHTML = "Score: 0 / 5";
+
+    document.getElementById("rakhiArea")
+    .innerHTML = "";
+
+    createRakhi();
+
+}
+
+
+function createRakhi(){
+
+    if(
+        !rakhiPlaying ||
+        rakhiScore >= 5
+    ){
+        return;
+    }
+
+
+    const area =
+        document.getElementById("rakhiArea");
+
+
+    const rakhi =
+        document.createElement("div");
+
+
+    rakhi.className =
+        "fallingRakhi";
+
+
+    rakhi.innerHTML =
+        "🎀";
+
+
+    const maxX =
+        Math.max(
+            0,
+            area.clientWidth - 55
+        );
+
+
+    rakhi.style.left =
+        Math.random() * maxX + "px";
+
+
+    area.appendChild(rakhi);
+
+
+    rakhi.onclick = function(){
+
+        if(!rakhiPlaying){
+            return;
+        }
+
+
+        rakhiScore++;
+
+
+        document.getElementById("rakhiScore")
+        .innerHTML =
+        "Score: " + rakhiScore + " / 5";
+
+
+        rakhi.remove();
+
+
+        if(rakhiScore >= 5){
+
+            rakhiPlaying = false;
+
+            rakhiCompleted = true;
+
+            createConfetti(50);
+
+            alert(
+                "🎉 Game 1 Complete!"
+            );
+
+            checkAllGames();
+
+        }else{
+
+            createRakhi();
+
+        }
+
+    };
+
+
+    setTimeout(function(){
+
+        if(rakhi.parentElement){
+
+            rakhi.remove();
+
+            if(rakhiPlaying){
+                createRakhi();
+            }
+
+        }
+
+    },2000);
+
+}
+
+
+/* =================================================
+   GAME 2 — MEMORY
+================================================= */
+
+const symbols = [
+
+    "🎀","🎀",
+    "❤️","❤️",
+    "🌸","🌸",
+    "💖","💖"
+
+];
+
+
+let firstCard = null;
+
+let secondCard = null;
+
+let matched = 0;
+
+let memoryLocked = false;
+
+
+function startMemoryGame(){
+
+    const board =
+        document.getElementById("memoryBoard");
+
+
+    board.innerHTML = "";
+
+
+    firstCard = null;
+
+    secondCard = null;
+
+    matched = 0;
+
+    memoryLocked = false;
+
+    memoryCompleted = false;
+
+
+    document.getElementById(
+        "memoryMessage"
+    ).innerHTML = "";
+
+
+    const shuffled =
+        [...symbols].sort(
+            () => Math.random() - .5
+        );
+
+
+    shuffled.forEach(function(symbol){
+
+        const card =
+            document.createElement("button");
+
+
+        card.className =
+            "memoryCard";
+
+
+        card.type =
+            "button";
+
+
+        card.innerHTML =
+            "❓";
+
+
+        card.dataset.symbol =
+            symbol;
+
+
+        card.onclick =
+        function(){
+
+            if(
+                memoryLocked ||
+                card.classList.contains("open")
+            ){
+                return;
+            }
+
+
+            card.classList.add("open");
+
+            card.innerHTML =
+                card.dataset.symbol;
+
+
+            if(firstCard === null){
+
+                firstCard = card;
+
+                return;
+            }
+
+
+            secondCard = card;
+
+            memoryLocked = true;
+
+
+            if(
+                firstCard.dataset.symbol ===
+                secondCard.dataset.symbol
+            ){
+
+                matched++;
+
+
+                firstCard = null;
+
+                secondCard = null;
+
+                memoryLocked = false;
+
+
+                if(matched === 4){
+
+                    memoryCompleted = true;
+
+
+                    document.getElementById(
+                        "memoryMessage"
+                    ).innerHTML =
+                    "🎉 Game 2 Complete!";
+
+
+                    createConfetti(50);
+
+                    checkAllGames();
+
+                }
+
+            }else{
+
+                setTimeout(function(){
+
+                    if(firstCard){
+
+                        firstCard.classList
+                        .remove("open");
+
+                        firstCard.innerHTML =
+                        "❓";
+
+                    }
+
+
+                    if(secondCard){
+
+                        secondCard.classList
+                        .remove("open");
+
+                        secondCard.innerHTML =
+                        "❓";
+
+                    }
+
+
+                    firstCard = null;
+
+                    secondCard = null;
+
+                    memoryLocked = false;
+
+                },700);
+
+            }
+
+        };
+
+
+        board.appendChild(card);
+
+    });
+
+}
+
+
+/* =================================================
+   CHECK BOTH
+================================================= */
+
+function checkAllGames(){
+
+    if(
+        rakhiCompleted &&
+        memoryCompleted
+    ){
+
+        createConfetti(120);
+
+
+        document.getElementById(
+            "champion"
+        ).style.display = "block";
+
+
+        setTimeout(function(){
+
+            document.getElementById(
+                "finalMessage"
+            ).style.display = "block";
+
+
+        },700);
+
+
+        setTimeout(function(){
+
+            document.getElementById(
+                "champion"
+            ).scrollIntoView({
+
+                behavior:"smooth",
+
+                block:"center"
+
+            });
+
+        },300);
+
+    }
+
+}
+
+
+/* =================================================
+   CONFETTI
+================================================= */
+
+function createConfetti(amount){
+
+    const emojis = [
+
+        "🎀",
+        "❤️",
+        "🌸",
+        "💖",
+        "✨",
+        "🎉",
+        "🌺"
+
+    ];
+
+
+    for(
+        let i=0;
+        i<amount;
+        i++
+    ){
+
+        const piece =
+            document.createElement("div");
+
+
+        piece.className =
+            "confetti";
+
+
+        piece.innerHTML =
+            emojis[
+                Math.floor(
+                    Math.random() *
+                    emojis.length
+                )
+            ];
+
+
+        piece.style.left =
+            Math.random()*100 + "vw";
+
+
+        piece.style.fontSize =
+            (15 + Math.random()*20) + "px";
+
+
+        piece.style.animationDuration =
+            (2.5 + Math.random()*3) + "s";
+
+
+        piece.style.animationDelay =
+            Math.random()*.8 + "s";
+
+
+        document.body.appendChild(piece);
+
+
+        setTimeout(function(){
+
+            piece.remove();
+
+        },6000);
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>
+
+
+ 
+
+
+   
